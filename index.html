@@ -1,0 +1,824 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>JAFFRIO MEUBLES</title>
+  <link rel="stylesheet" href="style.css" />
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+          <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" 
+         integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+
+  <!-- Announcement Bar -->
+ <div class="announcement-wrapper">
+  <button onclick="prevMessage()" aria-label="Previous" class="arrow left">
+    <svg viewBox="0 0 24 24">
+      <path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/>
+    </svg>
+  </button>
+
+  <div class="announcement-bar">
+    <span id="announcementText">Payez en 2x, 3x et en 4x sans frais en CB !</span>
+  </div>
+
+  <button onclick="nextMessage()" aria-label="Next" class="arrow right">
+    <svg viewBox="0 0 24 24">
+      <path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6z"/>
+    </svg>
+  </button>
+</div>
+
+
+  <!-- Top Section with Logo and Icons -->
+  <div class="top-section">
+    <div class="top-left">
+      <i class="fa fa-search icon-hover"></i>
+    </div>
+    <div class="top-center">
+      <img src="https://media-mct1-2.cdn.whatsapp.net/v/t61.24694-24/412913430_1033098484641919_9
+      73369866615678307_n.jpg?ccb=11-4&oh=01_Q5Aa2AF-ZwnVfvOnMnbE9spkAHKCjoDIOUBOGT6uJ6zIb1lIMg&oe=68A209AD&_nc_sid=5e03e0&_nc_cat=105" class="logo-img" />
+    </div>
+    <div class="top-right">
+      <span class="country-currency">France | EUR €</span>
+      <i class="fas fa-user icon-hover"></i>
+      <i class="fa-solid fa-cart-shopping icon-hover"></i>
+    </div>
+  </div>
+
+  <!-- Navigation Menu -->
+  <nav class="nav-menu">
+  <a href="#">ACCUEIL</a>
+  <a href="#">CANAPES</a>
+  <a href="#">LIT COFFRE</a>
+  <a href="#">TABLE A MANGER</a>
+  <a href="#">TABLE BASSE</a>
+  <a href="#">CHAISE</a>
+  <a href="#">CADRE DE LIT</a>
+
+  <!-- ACCESSOIRES with dropdown -->
+  <div class="dropdown">
+    <a href="javascript:void(0);" onclick="toggleAccessoires()" id="accessoiresLink">
+      ACCESSOIRES <svg class="dropdown-icon" viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg>
+    </a>
+    <div class="accessoires-submenu" id="accessoiresMenu">
+      <span>TABLE DE CHEVET</span>
+      <span>ETAGERE</span>
+      <span>CONSOLE</span>
+      <span>BANQUETTE</span>
+      <span>COIFFEUSE</span>
+      <span>MEUBLE TV</span>
+      <span>BUFFET</span>
+      <span>MEUBLE A CHAUSSURE</span>
+    </div>
+  </div>
+
+  <a href="#">MATELAS</a>
+  <a href="#">CONTACTEZ-NOUS</a>
+</nav>
+
+  <!-- Image Section + Offer Text -->
+  <div class="image-section">
+    <div class="image-card">
+      <img src="https://speciale-meubles.com/cdn/shop/files/Design_sans_titre_1.png?v=1701430044&width=500" alt="Cadre de Lit">
+      <span>Cadre de Lit</span>
+    </div>
+    <div class="image-card">
+      <img src="https://speciale-meubles.com/cdn/shop/files/Design_sans_titre_2.png?v=1701430336&width=500" alt="Lit Double">
+      <span>Lit Double</span>
+    </div>
+    <div class="image-card">
+      <img src="https://speciale-meubles.com/cdn/shop/files/Design_sans_titre_1_ca58f079-5606-4b7a-8df5-36892d106865.jpg?v=1705683570&width=500" alt="Canapés">
+      <span>Canapés</span>
+    </div>
+    <div class="image-card">
+      <img src="https://speciale-meubles.com/cdn/shop/files/Design_sans_titre_e1c7f71c-f228-48b6-a6b1-370fdd536bad.jpg?v=1743421270&width=500" alt="Table Basse">
+      <span>Table Basse</span>
+    </div>
+
+    <!-- SPECIAL OFFER Text -->
+    <div class="special-offer" id="specialOffer">SPECIALe OFFRE</div>
+  </div>
+ <div class="living-room-section">
+  <h2>LIVING ROOM TABLE</h2>
+</div>
+  
+<!-- SLIDER HTML -->
+<div class="slider-container">
+  <button class="slider-btn left" onclick="slideLeft()">❮</button>
+
+  <div class="slider-track" id="sliderTrack">
+    <div class="product-card">
+      <img src="https://confort80.com/cdn/shop/files/WhatsAppImage2025-04-16at10.23.32_13.jpg?v=1744967283&width=533" alt="Table 1">
+      <div class="product-title">Table Moderne</div>
+      <div class="product-price">€299</div>
+    </div>
+    <div class="product-card">
+      <img src="https://confort80.com/cdn/shop/files/WhatsAppImage2025-02-01at11.13.15_2.jpg?v=1738584411&width=533" alt="Table 2">
+      <div class="product-title">Table en Bois</div>
+      <div class="product-price">€349</div>
+    </div>
+    <div class="product-card">
+      <img src="https://confort80.com/cdn/shop/files/WhatsApp_Image_2025-03-04_at_16.02.17_3.jpg?v=1741100800&width=990" alt="Table 3">
+      <div class="product-title">Table Vintage</div>
+      <div class="product-price">€279</div>
+    </div>
+    <div class="product-card">
+      <img src="https://confort80.com/cdn/shop/files/WhatsApp_Image_2024-08-09_at_18.12.54.jpg?v=1736941421&width=533" alt="Table 4">
+      <div class="product-title">Table Classique</div>
+      <div class="product-price">€310</div>
+    </div>
+    <div class="product-card">
+      <img src="https://confort80.com/cdn/shop/files/WhatsAppImage2025-02-03at13.00.44_1.jpg?v=1738584272&width=990" alt="Table 5">
+      <div class="product-title">Table Design</div>
+      <div class="product-price">€399</div>
+    </div>
+    <div class="product-card">
+      <img src="https://confort80.com/cdn/shop/files/WhatsAppImage2024-04-05at12.54.10PM.jpg?v=1736941345&width=533" alt="Table 6">
+      <div class="product-title">Table Bois Foncé</div>
+      <div class="product-price">€289</div>
+    </div>
+    <div class="product-card">
+      <img src="https://confort80.com/cdn/shop/files/101904521.jpg?v=1745576540&width=533" alt="Table 7">
+      <div class="product-title">Table Compact</div>
+      <div class="product-price">€259</div>
+    </div>
+    <div class="product-card">
+      <img src="https://confort80.com/cdn/shop/files/a58be3f5-12c0-4dff-89a0-fd08f11b54c2_2024-07-20T12_51_16.481Z.png?v=1721479879&width=533" alt="Table 8">
+      <div class="product-title">Table Deluxe</div>
+      <div class="product-price">€329</div>
+    </div>
+    <div class="product-card">
+      <img src="https://confort80.com/cdn/shop/files/WhatsAppImage2024-03-03at16.44.51.jpg?v=1736941380&width=533" alt="Table 9">
+      <div class="product-title">Table Minimal</div>
+      <div class="product-price">€310</div>
+    </div>
+    <div class="product-card">
+      <img src="https://confort80.com/cdn/shop/files/WhatsAppImage2024-07-23at13.12.20_1.jpg?v=1736941455" alt="Table 10">
+      <div class="product-title">Table Élégante</div>
+      <div class="product-price">€369</div>
+    </div>
+  </div>
+<div class="button-wrapper">
+  <button class="see-all-btn">Show All</button>
+</div> 
+
+  <button class="slider-btn right" onclick="slideRight()">❯</button>
+</div>
+<!-- TABLE BASSE SECTION -->
+<div class="Tabke-Basse-section">
+  <h2>TABLE BASSE</h2>
+</div>
+
+<div class="slider-container">
+  <button class="slider-btn left" onclick="scrollLeftBasse()">❮</button>
+
+  <div class="slider-track" id="basseSliderTrack">
+    <div class="product-card">
+      <img src="https://confort80.com/cdn/shop/files/WhatsAppImage2024-12-20at18.57.58_2.jpg?v=1734717713&width=990" alt="Basse 1">
+      <div class="product-title">Table basse Bao</div>
+      <div class="product-price">239,00€</div>
+    </div>
+    <div class="product-card">
+      <img src="https://confort80.com/cdn/shop/files/WhatsAppImage2024-05-10at17_2024-05-10T15_28_09.391Z.png?v=1721479349&width=533" alt="Basse 2">
+      <div class="product-title">Table basse gigogne Zara</div>
+      <div class="product-price">299,00€</div>
+    </div>
+    <div class="product-card">
+      <img src="https://confort80.com/cdn/shop/files/WhatsAppImage2024-05-10at13.35.17_2.jpg?v=1742915554&width=533" alt="Basse 3">
+      <div class="product-title">Table basse gigogne Lina</div>
+      <div class="product-price">229,00€</div>
+    </div>
+    <div class="product-card">
+      <img src="https://confort80.com/cdn/shop/files/8NT0512.jpg?v=1745576222&width=533" alt="Basse 4">
+      <div class="product-title">Table basse Fuji 60+80cm</div>
+      <div class="product-price">279,00€</div>
+    </div>
+    <div class="product-card">
+      <img src="https://confort80.com/cdn/shop/files/WhatsAppImage2024-12-20at18.52.57_3.jpg?v=1734717666&width=990" alt="Basse 5">
+      <div class="product-title">Table basse Mey</div>
+      <div class="product-price">259,00€</div>
+    </div>
+    <div class="product-card">
+      <img src="https://confort80.com/cdn/shop/files/Design_sans_titre_60_-min.webp?v=1744791075&width=533" alt="Basse 6">
+      <div class="product-title">Table basse Twin Elisa</div>
+      <div class="product-price">139,00€</div>
+    </div>
+    <div class="product-card">
+      <img src="https://confort80.com/cdn/shop/files/WhatsAppImage2024-05-13at14.07.02_1.jpg?v=1715602596&width=533" alt="Basse 7">
+      <div class="product-title">Table basse Portofino</div>
+      <div class="product-price">415,00€</div>
+    </div>
+    <div class="product-card">
+      <img src="https://confort80.com/cdn/shop/files/WhatsAppImage2024-04-17at16.38.49_1.jpg?v=1713364883&width=533" alt="Basse 8">
+      <div class="product-title">Table basse Roméo</div>
+      <div class="product-price"> 369,00€</div>
+    </div>
+    <div class="product-card">
+      <img src="https://confort80.com/cdn/shop/files/WhatsAppImage2025-01-11at13.30.40_8c13474d-81e3-433a-b9bf-7f64c43f5509.jpg?v=1736600153&width=533" alt="Basse 9">
+      <div class="product-title">Table basse bois noyer Elisa 80cm</div>
+      <div class="product-price">149,00€</div>
+    </div>
+    <div class="product-card">
+      <img src="https://confort80.com/cdn/shop/files/WhatsAppImage2024-09-29at18.57.05.jpg?v=1729434158&width=533" alt="Basse 10">
+      <div class="product-title">Table basse Twin Hana</div>
+      <div class="product-price">139,00€</div>
+    </div>
+  </div>
+
+  <button class="slider-btn right" onclick="scrollRightBasse()">❯</button>
+</div>
+<div class="button-wrapper">
+  <button class="see-all-btn">Show All</button>
+</div> 
+
+<div class="sofa-collage">
+  <div class="big-image">
+    <div class="img-wrapper">
+      <img src="./canape.jfif" alt="Big Sofa" />
+    </div>
+  </div>
+  <div class="small-images">
+    <div class="top-smalls">
+      <div class="small-img">
+        <div class="img-wrapper">
+          <img src="https://speciale-meubles.com/cdn/shop/files/Design_sans_titre_1.jpg?v=1701431630&width=400" alt="Sofa Small 1" />
+        </div>
+      </div>
+      <div class="small-img">
+        <div class="img-wrapper">
+          <img src="https://speciale-meubles.com/cdn/shop/files/Design_sans_titre_2.jpg?v=1701431653&width=400" alt="Sofa Small 2" />
+        </div>
+      </div>
+    </div>
+    <div class="bottom-small">
+      <div class="img-wrapper">
+        <img src="https://speciale-meubles.com/cdn/shop/files/Design_sans_titre_4_6234dfbf-dc79-4913-b622-71687451dc57.jpg?v=1705669674&width=800" alt="Sofa Small 3" />
+      </div>
+    </div>
+  </div>
+</div>
+<!-- LIT COFFRE Section -->
+<div class="Lit-coffre-section">
+  <h2>LIT COFFRE</h2>
+</div>
+
+<!-- Slider Section -->
+<div class="slider-container">
+  <button class="slider-btn left" onclick="slideLeftCoffre()">❮</button>
+
+  <div class="slider-track" id="sliderTrackCoffre">
+    <div class="product-card">
+      <img src="https://confort80.com/cdn/shop/files/WhatsAppImage2024-05-25at15.45.17_1.jpg?v=1744381180&width=990" alt="Table 1">
+      <div class="product-title">Lit Coffre MIA</div>
+      <div class="product-price">€299</div>
+    </div>
+    <div class="product-card">
+      <img src="https://confort80.com/cdn/shop/files/CONFORT80_17_-min.webp?v=1744440823&width=990" alt="Table 2">
+      <div class="product-title">Lit Coffre ARIANNE</div>
+      <div class="product-price">€349</div>
+    </div>
+    <div class="product-card">
+      <img src="https://confort80.com/cdn/shop/files/WhatsAppImage2024-05-18at10.16.02_2.jpg?v=1716020224&width=990" alt="Table 3">
+      <div class="product-title">Lit Coffre Sultan Capitonne</div>
+      <div class="product-price">€279</div>
+    </div>
+    <div class="product-card">
+      <img src="https://confort80.com/cdn/shop/files/CONFORT80_4.webp?v=1744439576&width=990" alt="Table 4">
+      <div class="product-title">Lit Coffre Coco</div>
+      <div class="product-price">€310</div>
+    </div>
+    <div class="product-card">
+      <img src="https://confort80.com/cdn/shop/files/CONFORT80-_14__1.webp?v=1744440232&width=990" alt="Table 5">
+      <div class="product-title">Lit Coffre Maya</div>
+      <div class="product-price">€399</div>
+    </div>
+    <div class="product-card">
+      <img src="https://confort80.com/cdn/shop/files/Photositecanapesetlits_94.jpg?v=1744384195&width=990" alt="Table 6">
+      <div class="product-title">Lit Coffre ALMA Velours Blanc Cassé</div>
+      <div class="product-price">€289</div>
+    </div>
+    <div class="product-card">
+      <img src="https://speciale-meubles.com/cdn/shop/files/PhotosSITE2025_17.jpg?v=1747736595&width=600" alt="Table 7">
+      <div class="product-title">Lit Coffre HUGO Velours Beige</div>
+      <div class="product-price">€259</div>
+    </div>
+    <div class="product-card">
+      <img src="https://speciale-meubles.com/cdn/shop/files/Photos_SITE_2025_37.jpg?v=1746714398&width=600" alt="Table 8">
+      <div class="product-title">Lit Coffre CLOUTE Velours Beige</div>
+      <div class="product-price">€329</div>
+    </div>
+    <div class="product-card">
+      <img src="https://confort80.com/cdn/shop/files/WhatsAppImage2024-07-20at15.38.46.jpg?v=1721482754&width=533" alt="Table 9">
+      <div class="product-title">Lit Coffre Camille</div>
+      <div class="product-price">€310</div>
+    </div>
+    <div class="product-card">
+      <img src="https://confort80.com/cdn/shop/files/PhotosSITE2025_19_1.jpg?v=1748917169&width=990" alt="Table 10">
+      <div class="product-title">Lit Coffre HUGO Velours Gris</div>
+      <div class="product-price">€369</div>
+    </div>
+  </div> <!-- 🟢 slider-track ends here -->
+
+  <button class="slider-btn right" onclick="slideRightCoffre()">❯</button>
+</div>
+
+<!-- See All Button -->
+<div class="button-wrapper">
+  <button class="see-all-btn">Show All</button>
+</div>
+
+<!-- WhatsApp Floating Button -->
+<a href="https://wa.me/YOURNUMBER" target="_blank" aria-label="WhatsApp" class="whatsapp-float">
+  <i class="fa fa-whatsapp"></i>
+</a>
+
+<!-- Chairs Section -->
+<section class="chairs-section">
+  <h2 class="section-heading">Chairs</h2>
+  <div class="chair-grid">
+    <div class="chair-card">
+      <img src="https://confort80.com/cdn/shop/files/WhatsApp_Image_2025-07-11_at_16.34.22.jpg?v=1752244549&width=533" alt="Chair 1">
+      <h3 class="chair-title">Modern Chair</h3>
+      <p class="chair-price">$149.99</p>
+    </div>
+    <div class="chair-card">
+      <img src="https://confort80.com/cdn/shop/files/WhatsApp_Image_2025-07-11_at_18.19.16_2.jpg?v=1752251227&width=533" alt="Chair 2">
+      <h3 class="chair-title">Classic Armchair</h3>
+      <p class="chair-price">$199.99</p>
+    </div>
+    <div class="chair-card">
+      <img src="https://confort80.com/cdn/shop/files/WhatsAppImage2024-03-19at15.23.16.jpg?v=1712483915&width=533" alt="Chair 3">
+      <h3 class="chair-title">Elegant Seat</h3>
+      <p class="chair-price">$129.99</p>
+    </div>
+    <div class="chair-card">
+      <img src="https://confort80.com/cdn/shop/files/DC003BE.jpg?v=1742752469&width=533" alt="Chair 4">
+      <h3 class="chair-title">Luxury Chair</h3>
+      <p class="chair-price">$179.99</p>
+    </div>
+  </div>
+</section>
+<div class="button-wrapper">
+  <button class="see-all-btn">Show All</button>
+</div>
+
+ 
+ <section class="faq-wrapper">
+  <div class="faq-inner">
+    <h2 class="faq-title">Frequently Asked Questions</h2>
+
+    <div class="faq-box">
+      <div class="faq-toggle">
+        <span class="faq-text">What is your return policy?</span>
+        <span class="faq-arrow"></span>
+      </div>
+      <div class="faq-content">
+        We accept returns within 30 days of purchase. The item must be in original condition and packaging.
+      </div>
+    </div>
+
+    <div class="faq-box">
+      <div class="faq-toggle">
+        <span class="faq-text">How long does shipping take?</span>
+        <span class="faq-arrow"></span>
+      </div>
+      <div class="faq-content">
+        Shipping typically takes 3–7 business days depending on your location.
+      </div>
+    </div>
+
+    <div class="faq-box">
+      <div class="faq-toggle">
+        <span class="faq-text">Do you offer international shipping?</span>
+        <span class="faq-arrow"></span>
+      </div>
+      <div class="faq-content">
+        Yes, we ship to selected international locations. Shipping fees may vary.
+      </div>
+    </div>
+
+    <div class="faq-box">
+      <div class="faq-toggle">
+        <span class="faq-text">Can I cancel my order after placing it?</span>
+        <span class="faq-arrow"></span>
+      </div>
+      <div class="faq-content">
+        You can cancel your order within 12 hours of placement by contacting our support team.
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="review-section">
+  <div class="review-header">
+    <img src="https://lh3.googleusercontent.com/p/AF1QipNJXWrZLlkxqO-u_MiGNNSv4gdMkxZvAKL00t_7=w800-h500-k-no" alt="Logo" class="review-logo">
+    <h2>Jaffrio Meubles</h2>
+    <div class="review-stars">★★★★★</div>
+    <p>190 Google Reviews</p>
+  </div>
+
+  <div class="review-slider-wrapper">
+    <button class="nav-btn left" onclick="slideReviews(-1)">❮</button>
+
+    <div class="review-slider" id="reviewSlider">
+      <!-- Review Card 1 -->
+      <div class="review-card">
+        <div class="review-top">
+          <div class="avatar">M</div>
+          <div>
+            <h4>Marlaine Mougnol</h4>
+            <small>June 22, 2025</small>
+          </div>
+          <img src="https://upload.wikimedia.org/wikipedia/commons/5/53/Google_%22G%22_Logo.svg" class="google-icon">
+        </div>
+        <div class="stars">★★★★★</div>
+        <p class="review-text">Amedi is very fast and professional, works very impeccably.</p>
+      </div>
+
+      <!-- Repeat for other reviews -->
+      <div class="review-card">
+        <div class="review-top">
+          <div class="avatar">N</div>
+          <div>
+            <h4>Nikola Nikolic</h4>
+            <small>June 21, 2025</small>
+          </div>
+          <img src="https://upload.wikimedia.org/wikipedia/commons/5/53/Google_%22G%22_Logo.svg" class="google-icon">
+        </div>
+        <div class="stars">★★★★★</div>
+        <p class="review-text">Thank you Adeb.</p>
+      </div>
+
+      <div class="review-card">
+        <div class="review-top">
+          <div class="avatar">S</div>
+          <div>
+            <h4>SHARK OFF</h4>
+            <small>June 21, 2025</small>
+          </div>
+          <img src="https://upload.wikimedia.org/wikipedia/commons/5/53/Google_%22G%22_Logo.svg" class="google-icon">
+        </div>
+        <div class="stars">★★★★★</div>
+        <p class="review-text">Very good delivery from Amedi and Otak. Thank you very much 👍🏽</p>
+      </div>
+
+      <div class="review-card">
+        <div class="review-top">
+          <div class="avatar">B</div>
+          <div>
+            <h4>Basma</h4>
+            <small>June 17, 2025</small>
+          </div>
+          <img src="https://upload.wikimedia.org/wikipedia/commons/5/53/Google_%22G%22_Logo.svg" class="google-icon">
+        </div>
+        <div class="stars">★★★★★</div>
+        <p class="review-text">Fast delivery before the date. Super attentive team.</p>
+      </div>
+
+<div class="review-card">
+        <div class="review-top">
+          <div class="avatar">M</div>
+          <div>
+            <h4>Marlaine Mougnol</h4>
+            <small>June 22, 2025</small>
+          </div>
+          <img src="https://upload.wikimedia.org/wikipedia/commons/5/53/Google_%22G%22_Logo.svg" class="google-icon">
+        </div>
+        <div class="stars">★★★★★</div>
+        <p class="review-text">Amedi is very fast and professional, works very impeccably.</p>
+      </div>
+      <div class="review-card">
+        <div class="review-top">
+          <div class="avatar">M</div>
+          <div>
+            <h4>Marlaine Mougnol</h4>
+            <small>June 22, 2025</small>
+          </div>
+          <img src="https://upload.wikimedia.org/wikipedia/commons/5/53/Google_%22G%22_Logo.svg" class="google-icon">
+        </div>
+        <div class="stars">★★★★★</div>
+        <p class="review-text">Amedi is very fast and professional, works very impeccably.</p>
+      </div>
+      <div class="review-card">
+        <div class="review-top">
+          <div class="avatar">M</div>
+          <div>
+            <h4>Marlaine Mougnol</h4>
+            <small>June 22, 2025</small>
+          </div>
+          <img src="https://upload.wikimedia.org/wikipedia/commons/5/53/Google_%22G%22_Logo.svg" class="google-icon">
+        </div>
+        <div class="stars">★★★★★</div>
+        <p class="review-text">Amedi is very fast and professional, works very impeccably.</p>
+      </div>
+      <div class="review-card">
+        <div class="review-top">
+          <div class="avatar">M</div>
+          <div>
+            <h4>Marlaine Mougnol</h4>
+            <small>June 22, 2025</small>
+          </div>
+          <img src="https://upload.wikimedia.org/wikipedia/commons/5/53/Google_%22G%22_Logo.svg" class="google-icon">
+        </div>
+        <div class="stars">★★★★★</div>
+        <p class="review-text">Amedi is very fast and professional, works very impeccably.</p>
+      </div>
+      <div class="review-card">
+        <div class="review-top">
+          <div class="avatar">M</div>
+          <div>
+            <h4>Marlaine Mougnol</h4>
+            <small>June 22, 2025</small>
+          </div>
+          <img src="https://upload.wikimedia.org/wikipedia/commons/5/53/Google_%22G%22_Logo.svg" class="google-icon">
+        </div>
+        <div class="stars">★★★★★</div>
+        <p class="review-text">Amedi is very fast and professional, works very impeccably.</p>
+      </div>
+      <div class="review-card">
+        <div class="review-top">
+          <div class="avatar">M</div>
+          <div>
+            <h4>Marlaine Mougnol</h4>
+            <small>June 22, 2025</small>
+          </div>
+          <img src="https://upload.wikimedia.org/wikipedia/commons/5/53/Google_%22G%22_Logo.svg" class="google-icon">
+        </div>
+        <div class="stars">★★★★★</div>
+        <p class="review-text">Amedi is very fast and professional, works very impeccably.</p>
+      </div>
+        </div>
+
+    <button class="nav-btn right" onclick="slideReviews(1)">❯</button>
+  </div>
+</section>
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- Left Column -->
+    <div class="footer-left">
+      <img src="/logo 2.jfif" alt="Logo">
+      <p>📧 Email: <a href="mailto:jaffrimeubles@gmail.com">jaffrimeubles@gmail.com</a></p>
+      <p>📍 Address: 42 Bd Jules Ferry, 95190 Goussainville, France</p>
+      <p>📞 Tel: +33 7 56 75 67 95</p>
+    </div>
+
+    <!-- Product Links -->
+    <div class="footer-column">
+      <h4>Nos Produits</h4>
+      <ul>
+        <li><a href="#">Canapés</a></li>
+        <li><a href="#">Lits Coffres</a></li>
+        <li><a href="#">Tables Basses</a></li>
+        <li><a href="#">Chaises</a></li>
+      </ul>
+    </div>
+
+    <!-- Support Links -->
+    <div class="footer-column">
+      <h4>Support</h4>
+      <ul>
+        <li><a href="#">Livraison</a></li>
+        <li><a href="#">Retour</a></li>
+        <li><a href="#">FAQ</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Social Media -->
+    <div class="footer-column">
+      <h4>@JaffriMeubles</h4>
+      <p>Suivez-nous sur nos réseaux sociaux</p>
+      <div class="social-icons">
+        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Subscribe Section -->
+  <div class="subscribe-section">
+    <h3>Subscribe to our emails</h3>
+    <div class="subscribe-box">
+      <input type="email" placeholder="Enter your email">
+      <button>Subscribe</button>
+    </div>
+  </div>
+
+  <!-- Payment Icons -->
+  <div class="payment-icons">
+    <img src="https://www.iconpacks.net/icons/free-icons-6/free-american-express-credit-card-payment-method-icon-19678-thumb.png" alt="Amex" />
+    <img src="https://www.svgrepo.com/show/508410/cb.svg" alt="CB" />
+    <img src="https://upload.wikimedia.org/wikipedia/commons/0/04/Mastercard-logo.png" alt="MasterCard" />
+    <img src="https://upload.wikimedia.org/wikipedia/commons/4/41/Visa_Logo.png" alt="Visa" />
+    <img src="data:image/png;base64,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" alt="Apple Pay" />
+  </div>
+
+  <!-- Bottom Footer -->
+  <div class="footer-bottom">
+    © 2025 Jaffri Meubles. Tous droits réservés.
+  </div>
+</footer>
+
+
+
+<!-- CSS STYLES -->
+<style>
+
+.slider-container {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  margin: 40px auto;
+  padding: 0 15px;
+}
+
+/* ========== SLIDER TRACK ========== */
+.slider-track {
+  display: flex;
+  transition: transform 0.3s ease-in-out;
+  scroll-behavior: smooth;
+  overflow-x: auto;
+  gap: 20px;
+  padding: 20px 0;
+  scrollbar-width: none;
+}
+
+.slider-track::-webkit-scrollbar {
+  display: none;
+}
+
+/* ========== PRODUCT CARD ========== */
+.product-card {
+  min-width: 320px;
+  max-width: 320px;
+  height: 450px;
+  background: #f8f8f8;
+  border-radius: 8px;
+  padding: 10px;
+  box-sizing: border-box;
+  text-align: center;
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+/* ========== PRODUCT IMAGE ========== */
+.product-card img {
+  width: 100%;
+  height: 370px;
+  object-fit: cover;
+  border-radius: 6px;
+  transition: transform 0.4s ease;
+  display: block;
+}
+
+/* Zoom effect on hover */
+.product-card:hover img {
+  transform: scale(1.05);
+}
+
+/* ========== TEXTS ========== */
+.product-title {
+  margin-top: 10px;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.product-price {
+  font-size: 16px;
+  font-weight: 500;
+  color: #333;
+  margin-top: 5px;
+}
+
+/* ========== SLIDER BUTTONS ========== */
+.slider-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0, 0, 0, 0.5);
+  color: white;
+  border: none;
+  font-size: 20px;
+  padding: 6px 10px;
+  cursor: pointer;
+  z-index: 2;
+  border-radius: 4px;
+}
+
+.slider-btn.left {
+  left: 10px;
+}
+
+.slider-btn.right {
+  right: 10px;
+}
+
+/* ========== RESPONSIVE MEDIA QUERIES ========== */
+@media screen and (max-width: 1024px) {
+  .product-card {
+    min-width: 280px;
+    max-width: 280px;
+    height: 430px;
+  }
+
+  .product-card img {
+    height: 340px;
+  }
+
+  .product-title {
+    font-size: 16px;
+  }
+
+  .product-price {
+    font-size: 15px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .product-card {
+    min-width: 240px;
+    max-width: 240px;
+    height: 410px;
+  }
+
+  .product-card img {
+    height: 320px;
+  }
+
+  .slider-btn {
+    font-size: 18px;
+    padding: 5px 8px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .product-card {
+    min-width: 200px;
+    max-width: 200px;
+    height: 390px;
+  }
+
+  .product-card img {
+    height: 290px;
+  }
+
+  .product-title {
+    font-size: 15px;
+  }
+
+  .product-price {
+    font-size: 14px;
+  }
+
+  .slider-btn {
+    font-size: 16px;
+    padding: 4px 6px;
+  }
+}
+</style>
+
+<!-- JAVASCRIPT -->
+<script>
+  const track = document.getElementById('sliderTrack');
+const cardWidth = 370;
+  function slideLeft() {
+    track.scrollBy({ left: -cardWidth * 1, behavior: 'smooth' });
+  }
+
+  function slideRight() {
+    track.scrollBy({ left: cardWidth * 1, behavior: 'smooth' });
+  }
+
+ const basseSlider = document.getElementById('basseSliderTrack');
+  const basseCardWidth = 370;
+
+  function scrollLeftBasse() {
+    basseSlider.scrollBy({ left: -basseCardWidth, behavior: 'smooth' });
+  }
+
+  function scrollRightBasse() {
+    basseSlider.scrollBy({ left: basseCardWidth, behavior: 'smooth' });
+  }
+
+const trackCoffre = document.getElementById('sliderTrackCoffre');
+    function slideLeftCoffre() {
+      if (trackCoffre) trackCoffre.scrollBy({ left: -cardWidth, behavior: 'smooth' });
+    }
+    function slideRightCoffre() {
+      if (trackCoffre) trackCoffre.scrollBy({ left: cardWidth, behavior: 'smooth' });
+    }
+
+</script>
+
+
+
+</body>
+</html>
